@@ -35,7 +35,9 @@ public class CollectionPanel extends JPanel{
             refreshTable();
 
     }
-
+    
+    //Creates a table representation of the user's collection. 
+    // Has tableModelListener because it allows user to change the stats (rating, status) of the selected project in the collection via the collectionpanel itself. 
     public void createTable() {
         tableModel = new DefaultTableModel(
                 new String[]{"Album", "Artist", "Year", "Rating", "Status"}, 0
@@ -118,7 +120,8 @@ public class CollectionPanel extends JPanel{
         manager.removeAlbum(album.getId());
         refreshTable();
     }
-
+    
+    //Rebuilds the table each time it is called 
     public void refreshTable() {
         tableModel.setRowCount(0);
 
