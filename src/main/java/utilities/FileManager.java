@@ -18,6 +18,8 @@ public class FileManager {
         return new String(Base64.getDecoder().decode(value));
     }
 
+    //The load function essentially loads the user's previously saved albums back into the application. 
+    // It rebuilds the albums from the stored .txt local file and adds it into a arraylist and returns it with album objects. 
     public static ArrayList<Album> load() {
         ArrayList<Album> albumList = new ArrayList<>();
 
@@ -54,7 +56,10 @@ public class FileManager {
 
         return albumList;
     }
-
+    
+    // Save method is an autosave feature that permanently stores a user's collection. 
+    // It writes the album object's properties into the user's local store file path. 
+    // It is stored locally so the user has easy access to their file and for ease of not requiring a database. 
     public static void save(ArrayList<Album> albums) {
         try {
             Path path = Paths.get(filePath);
