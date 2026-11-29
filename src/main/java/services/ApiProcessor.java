@@ -15,7 +15,13 @@ public class ApiProcessor {
     public ApiProcessor() {
         client = HttpClient.newHttpClient();
     }
-
+    
+    /*
+    * SearchFunc method 
+    *
+    * - Searches for album releases only via specifications in the built url along with a limit of 20 results.
+    * - Takes the JSON from musicbrainz and builds an album object within the function itself. 
+    */
     public ArrayList<Album> searchFunc(String apiReq) throws Exception {
         ArrayList<Album> results = new ArrayList<>();
 
