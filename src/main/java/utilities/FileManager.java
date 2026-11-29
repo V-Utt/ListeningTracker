@@ -7,12 +7,11 @@ import java.util.Base64;
 import java.nio.file.*;
 
 public class FileManager {
-    private static final String filePath = "data/albums.txt";
+    private static final String filePath = System.getProperty("user.home") + "/ListeningTracker/albums.txt";
 
     private static String encode(String value) {
         return Base64.getEncoder().encodeToString(
-                value.getBytes()
-        );
+                value.getBytes());
     }
 
     private static String decode(String value) {
@@ -39,7 +38,8 @@ public class FileManager {
                     continue;
                 }
 
-                Album album = new Album(decode(pathSplit[0]), decode(pathSplit[1]), decode(pathSplit[2]), decode(pathSplit[3]));
+                Album album = new Album(decode(pathSplit[0]), decode(pathSplit[1]), decode(pathSplit[2]),
+                        decode(pathSplit[3]));
 
                 album.setRating(Integer.parseInt(pathSplit[4]));
                 album.setUserStat(decode(pathSplit[5]));
@@ -68,8 +68,7 @@ public class FileManager {
                                     encode(album.getArtist()) + "\t" +
                                     encode(album.getYear()) + "\t" +
                                     album.getRating() + "\t" +
-                                    encode(album.getUserStat())
-                    );
+                                    encode(album.getUserStat()));
                     writer.newLine();
                 }
             }
@@ -77,6 +76,5 @@ public class FileManager {
             e.printStackTrace();
         }
     }
-
 
 }
