@@ -1,7 +1,16 @@
 package gui;
-import javax.swing.*;
+import java.awt.BorderLayout;
+import java.awt.FlowLayout;
+
+import javax.swing.BorderFactory;
+import javax.swing.DefaultCellEditor;
+import javax.swing.JButton;
+import javax.swing.JComboBox;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+import javax.swing.JScrollPane;
+import javax.swing.JTable;
 import javax.swing.table.DefaultTableModel;
-import java.awt.*;
 
 import models.Album;
 import services.AlbumManager;
@@ -23,6 +32,7 @@ public class CollectionPanel extends JPanel{
             add(title, BorderLayout.NORTH);
 
             createTable();
+            refreshTable();
 
     }
 
