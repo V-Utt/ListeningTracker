@@ -31,6 +31,9 @@ public class SearchBar extends JPanel{
 
     }
 
+    // Creates the search bar interface and allows users to search for albums using MusicBrainz.
+    // Users can clikc on the search button or enter key to search. 
+    // The same search logic is used for both the button and enter key so users can submit searches either way.
     public void makeSearchBar() {
         JPanel topPanel = new JPanel(new BorderLayout(10, 10));
         JLabel title = new JLabel("search");
@@ -101,6 +104,9 @@ public class SearchBar extends JPanel{
 
     }
 
+    // Creates a table representation of search results 
+    // Add button allows user to add album to collection. 
+    // Uses DefaultTableModel so manipulating table contents dont have to be done manually. 
     public void showSearchResults() {
         tableModel = new DefaultTableModel(new String[]{"Album", "Artist", "Year"}, 0);
 
