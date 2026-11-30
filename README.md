@@ -19,11 +19,13 @@ musicbrainz api
 
 # step-by-step setup instructions
 
-Install jdk 25 at least
+Install jdk 17 at least
 Install Apache Maven 3.9 at least
 
 Clone the repo: 
 git clone https://github.com/V-Utt/ListeningTracker.git
+
+Then:
 cd ListeningTracker
 
 run: mvn clean package
