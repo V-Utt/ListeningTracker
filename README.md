@@ -37,14 +37,15 @@ go to target folder and find the jar file in there and run it by opening the fil
 # Roadmap
 
 - [x] Build the ui with Java Swing.
-- [x] Search album release groups using the musicbrainz api.
-- [x] Display album search results with title, artist, and year.
-- [x] Add a selected search result to the personal collection.
-- [x] Display the saved collection as a table.
+- [x] Search album release groups using musicbrainz api.
+- [x] Display user's collection as a table.
 - [x] Edit an album's rating and listening status.
 - [x] Remove an album from the collection.
+- [x] Create Search Bar (Scheduled Feature)
+- [x] Display album search results with title, artist, and year.
+- [x] Add a selected search result to the personal collection.
 - [x] Permanently store the collection locally and reload it when the app starts.
-- [x] Package the application as an executable JAR with Maven Shade Plugin.
+- [x] Package the application as an executable jar using maven shade. 
 - [ ] Improve showing the error messages for api or network failures.
 - [ ] Add sorting and filtering options for the collection.
 - [ ] Improve the ui. 
